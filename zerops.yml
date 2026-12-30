@@ -1,7 +1,7 @@
 zerops:
-  - setup: Rat
+  - setup: nodejs
     build:
-      base: nodejs@20
+      base: alpine/nodejs@22
       buildCommands:
         - npm install
       deployFiles:
