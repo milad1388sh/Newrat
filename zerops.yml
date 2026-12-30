@@ -1,0 +1,16 @@
+zerops:
+  - setup: Rat
+    build:
+      base: nodejs@20
+      buildCommands:
+        - npm install
+      deployFiles:
+        - ./
+      cache: node_modules
+
+    run:
+      base: nodejs@20
+      ports:
+        - port: 8999
+          httpSupport: true
+      start: node index.js
